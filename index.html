@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sas-Troid - Salamander Adventure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="title-screen" id="titleScreen">
+            <h1>SAS-TROID</h1>
+            <p class="subtitle">A Salamander's Adventure</p>
+            <div class="menu">
+                <button id="newGameBtn" class="menu-button">New Game</button>
+                <button id="continueBtn" class="menu-button">Continue</button>
+                <button id="controlsBtn" class="menu-button">Controls</button>
+            </div>
+            <div id="controlsInfo" class="controls-info hidden">
+                <h2>Controls</h2>
+                <p>Arrow Keys - Move</p>
+                <p>Space - Jump</p>
+                <p>Z - Shoot</p>
+                <p>ESC - Pause/Menu</p>
+                <button id="backBtn" class="menu-button">Back</button>
+            </div>
+        </div>
+        
+        <div class="game-screen hidden" id="gameScreen">
+            <div class="hud">
+                <div class="health-container">
+                    <span>HEALTH</span>
+                    <div class="health-bar">
+                        <div class="health-fill" id="healthFill"></div>
+                    </div>
+                </div>
+                <div class="ammo-container">
+                    <span>ENERGY</span>
+                    <div id="ammoCount">∞</div>
+                </div>
+                <div class="items-container" id="itemsContainer">
+                    <span>ITEMS</span>
+                    <div class="items-list" id="itemsList"></div>
+                </div>
+            </div>
+            <canvas id="gameCanvas" width="800" height="600"></canvas>
+            <div class="minimap" id="minimap"></div>
+        </div>
+        
+        <div class="pause-menu hidden" id="pauseMenu">
+            <h2>PAUSED</h2>
+            <button id="resumeBtn" class="menu-button">Resume</button>
+            <button id="saveBtn" class="menu-button">Save Game</button>
+            <button id="quitBtn" class="menu-button">Quit to Menu</button>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
